@@ -1,0 +1,11 @@
+[project]
+name = "crewai-projects"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai[tools]>=0.141.0",
+    "openai>=1.0.0", # Official OpenAI Python client
+    "python-dotenv>=1.1.1",
+]
